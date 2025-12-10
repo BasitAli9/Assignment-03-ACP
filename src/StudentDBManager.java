@@ -8,6 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class StudentDBManager {
+
     // --- change these to your DB credentials ---
     public static final String DB_URL = "jdbc:mysql://localhost:3306/studentdb1?useSSL=false&allowPublicKeyRetrieval=true";
     public static final String DB_USER = "root";
